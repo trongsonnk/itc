@@ -1,0 +1,19 @@
+# Sao chép thành deploy/install.yml (file này đã được .gitignore), điền thông tin thật rồi chạy:
+#   php flarum install --file=deploy/install.yml
+debug: false
+baseUrl: https://ten-mien-cua-ban.org
+databaseConfiguration:
+  driver: mysql          # mysql (MySQL/MariaDB), pgsql hoặc sqlite
+  host: localhost
+  port: 3306
+  database: flarum
+  username: flarum
+  password: "DOI_MAT_KHAU"
+  prefix: ""
+adminUser:
+  username: quantri
+  password: "DOI_MAT_KHAU_QUAN_TRI"
+  email: email-quan-tri@ten-mien-cua-ban.org
+settings:
+  forum_title: "Tên diễn đàn"
+  default_locale: vi

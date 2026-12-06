@@ -1,0 +1,84 @@
+[
+  {
+    "name": "Tin tức Công giáo", "slug": "tin-tuc", "color": "#b71c1c", "icon": "fas fa-newspaper",
+    "description": "Tin Giáo hội hoàn vũ, Giáo hội Việt Nam, giáo phận, giáo xứ.",
+    "children": [
+      { "name": "Giáo hội hoàn vũ", "slug": "tin-hoan-vu" },
+      { "name": "Giáo hội Việt Nam", "slug": "tin-viet-nam" },
+      { "name": "Giáo phận & Giáo xứ", "slug": "tin-giao-xu" }
+    ]
+  },
+  {
+    "name": "Lời Chúa & Suy niệm", "slug": "loi-chua", "color": "#6a1b9a", "icon": "fas fa-bible",
+    "description": "Hái lộc Lời Chúa, suy niệm Tin Mừng, bài giảng.",
+    "children": [
+      { "name": "Hái lộc Lời Chúa", "slug": "hai-loc-loi-chua" },
+      { "name": "Suy niệm Tin Mừng", "slug": "suy-niem" },
+      { "name": "Bài giảng", "slug": "bai-giang" }
+    ]
+  },
+  {
+    "name": "Giáo lý & Đức tin", "slug": "giao-ly", "color": "#1565c0", "icon": "fas fa-cross",
+    "description": "Học giáo lý, hỏi đáp thắc mắc Công giáo, bí tích, phụng vụ.",
+    "children": [
+      { "name": "Giáo lý", "slug": "hoc-giao-ly" },
+      { "name": "Thắc mắc Công giáo", "slug": "thac-mac", "description": "Đặt câu hỏi, chọn câu trả lời hay nhất." },
+      { "name": "Bí tích & Phụng vụ", "slug": "bi-tich-phung-vu" }
+    ]
+  },
+  {
+    "name": "Tâm sự ẩn danh", "slug": "tam-su-an-danh", "color": "#455a64", "icon": "fas fa-user-secret",
+    "description": "Gửi tâm sự kín cho Ban điều hành, bài được đăng dưới tên \"Người giấu tên\" để cộng đoàn cầu nguyện, động viên. (Không thay thế Bí tích Hòa Giải.)"
+  },
+  {
+    "name": "Thư viện Công giáo", "slug": "thu-vien", "color": "#4e342e", "icon": "fas fa-book",
+    "description": "Kinh Thánh, sách, ấn phẩm, tranh ảnh, tài nguyên Công giáo.",
+    "children": [
+      { "name": "Kinh Thánh", "slug": "kinh-thanh" },
+      { "name": "Chia sẻ sách & ấn phẩm", "slug": "chia-se-sach" },
+      { "name": "Tranh ảnh Công giáo", "slug": "tranh-anh" },
+      { "name": "Tài nguyên Công giáo", "slug": "tai-nguyen" }
+    ]
+  },
+  {
+    "name": "Thánh ca & Cử điệu", "slug": "thanh-ca", "color": "#00838f", "icon": "fas fa-music",
+    "description": "Bản nhạc, audio, hợp âm thánh ca; hướng dẫn cử điệu, dâng hoa.",
+    "children": [
+      { "name": "Thánh ca", "slug": "thanh-ca-ban-nhac" },
+      { "name": "Cử điệu & Dâng hoa", "slug": "cu-dieu" }
+    ]
+  },
+  {
+    "name": "Thiết kế Công giáo", "slug": "thiet-ke", "color": "#ef6c00", "icon": "fas fa-palette",
+    "description": "Chia sẻ file thiết kế: phông nền, poster lễ, thiệp, banner, slide."
+  },
+  {
+    "name": "Giáo dục nhân bản", "slug": "giao-duc-nhan-ban", "color": "#2e7d32", "icon": "fas fa-seedling",
+    "description": "Gia đình, giới trẻ, thiếu nhi, kỹ năng sống, giáo dục đức tin."
+  },
+  {
+    "name": "Kết nối & Hẹn hò", "slug": "ket-noi", "color": "#c2185b", "icon": "fas fa-heart",
+    "description": "Làm quen, kết bạn, tìm bạn đời Công giáo. Chỉ dành cho thành viên đã xác minh, từ 18 tuổi."
+  },
+  {
+    "name": "Chợ Công giáo", "slug": "cho-cong-giao", "color": "#f9a825", "icon": "fas fa-store",
+    "description": "Siêu thị Công giáo, giao lưu trao đổi tượng ảnh, rao vặt.",
+    "children": [
+      { "name": "Siêu thị Công giáo", "slug": "sieu-thi" },
+      { "name": "Trao đổi tượng ảnh", "slug": "tuong-anh" },
+      { "name": "Rao vặt Công giáo", "slug": "rao-vat" }
+    ]
+  },
+  {
+    "name": "Việc làm", "slug": "viec-lam", "color": "#5d4037", "icon": "fas fa-briefcase",
+    "description": "Tuyển dụng, tìm việc giữa người Công giáo."
+  },
+  {
+    "name": "Nhà trọ & Cho thuê", "slug": "nha-tro", "color": "#0277bd", "icon": "fas fa-home",
+    "description": "Cho thuê, tìm nhà trọ gần nhà thờ, ở ghép."
+  },
+  {
+    "name": "Góp ý & Hỗ trợ", "slug": "gop-y", "color": "#757575", "icon": "fas fa-life-ring",
+    "description": "Nội quy, hướng dẫn sử dụng, góp ý cho Ban điều hành."
+  }
+]

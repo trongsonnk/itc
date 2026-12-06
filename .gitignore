@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+.idea
+.env
+config.php
+vendor/
+storage/*.sqlite
+deploy/install.yml
