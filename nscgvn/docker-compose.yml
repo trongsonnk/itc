@@ -1,0 +1,56 @@
+services:
+  db:
+    image: mariadb:11
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: ${DB_NAME:-nscgvn}
+      MARIADB_USER: ${DB_USER:-nscgvn}
+      MARIADB_PASSWORD: ${DB_PASSWORD:-nscgvn_pass}
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-root_pass}
+    volumes:
+      - db_data:/var/lib/mysql
+
+  wordpress:
+    image: wordpress:6-php8.3-apache
+    restart: unless-stopped
+    depends_on:
+      - db
+    ports:
+      - "${WP_PORT:-8080}:80"
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_NAME: ${DB_NAME:-nscgvn}
+      WORDPRESS_DB_USER: ${DB_USER:-nscgvn}
+      WORDPRESS_DB_PASSWORD: ${DB_PASSWORD:-nscgvn_pass}
+      WORDPRESS_CONFIG_EXTRA: |
+        define('WP_MEMORY_LIMIT', '256M');
+        define('DISALLOW_FILE_EDIT', true);
+    volumes:
+      - wp_data:/var/www/html
+      - ./wp-content/themes/nscgvn:/var/www/html/wp-content/themes/nscgvn
+      - ./data:/data:ro
+
+  wpcli:
+    image: wordpress:cli-php8.3
+    user: "33:33"
+    env_file:
+      - path: .env
+        required: false
+    depends_on:
+      - db
+      - wordpress
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_NAME: ${DB_NAME:-nscgvn}
+      WORDPRESS_DB_USER: ${DB_USER:-nscgvn}
+      WORDPRESS_DB_PASSWORD: ${DB_PASSWORD:-nscgvn_pass}
+    volumes:
+      - wp_data:/var/www/html
+      - ./wp-content/themes/nscgvn:/var/www/html/wp-content/themes/nscgvn
+      - ./scripts:/scripts:ro
+      - ./data:/data:ro
+    profiles: ["tools"]
+
+volumes:
+  db_data:
+  wp_data:
