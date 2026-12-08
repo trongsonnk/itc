@@ -49,7 +49,14 @@ def tts(text, out):
         Path(out).write_bytes(r.content)
     else:
         voice = os.environ.get("EDGE_VOICE", "vi-VN-HoaiMyNeural")
-        asyncio.run(_edge(text, out, voice))
+        import time
+        for attempt in range(6):  # the free service drops connections now and then
+            try:
+                asyncio.run(_edge(text, out, voice)); return
+            except Exception as e:
+                print(f"  tts retry {attempt + 1}: {e.__class__.__name__}")
+                time.sleep(5 * (attempt + 1))
+        raise RuntimeError("TTS failed after retries")
 
 
 def duration(path):
@@ -202,10 +209,17 @@ def main():
         days = {(start + dt.timedelta(d)).isoformat() for d in range(a.days)}
         sel = [i for i in items if i["date"] in days]
     outdir = ROOT.parent / "videos"
+    failed = []
     for it in sel:
         if (outdir / f"{it['id']}.mp4").exists() and not a.force:
             print("skip", it["id"]); continue
-        render(it, catalog, outdir, ROOT / "assets")
+        try:
+            render(it, catalog, outdir, ROOT / "assets")
+        except Exception as e:  # keep going: one failed reel must not block the rest
+            print(f"FAILED {it['id']}: {e}")
+            failed.append(it["id"])
+    if failed:
+        print("Failed:", ", ".join(failed))
 
 
 if __name__ == "__main__":
