@@ -1,0 +1,65 @@
+name: Render Reels NSCGVN
+
+on:
+  schedule:
+    - cron: "17 20 * * *"   # 03:17 giờ Việt Nam mỗi ngày
+  workflow_dispatch:
+    inputs:
+      from:
+        description: "Ngày bắt đầu (YYYY-MM-DD), để trống = hôm nay"
+        required: false
+      days:
+        description: "Số ngày cần render"
+        default: "2"
+      force:
+        description: "Render lại kể cả video đã có (true/false)"
+        default: "false"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-reels
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      TZ: Asia/Ho_Chi_Minh
+      TTS_PROVIDER: ${{ vars.TTS_PROVIDER || 'edge' }}
+      EDGE_VOICE: ${{ vars.EDGE_VOICE || 'vi-VN-HoaiMyNeural' }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cài công cụ
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q edge-tts pillow requests
+      - name: Tải ảnh sản phẩm
+        run: python reels/fetch_assets.py
+      - name: Render video
+        run: |
+          FROM="${{ github.event.inputs.from }}"
+          [ -z "$FROM" ] && FROM=$(date +%F)
+          DAYS="${{ github.event.inputs.days || '2' }}"
+          FORCE=""
+          [ "${{ github.event.inputs.force }}" = "true" ] && FORCE="--force"
+          python reels/render.py --from "$FROM" --days "$DAYS" $FORCE
+      - name: Dọn video cũ hơn 5 ngày
+        run: |
+          CUTOFF=$(date -d '-5 days' +%F)
+          for f in videos/*.mp4; do
+            [ -e "$f" ] || continue
+            d=$(basename "$f" | cut -c1-10)
+            [[ "$d" < "$CUTOFF" ]] && git rm -q "$f" || true
+          done
+      - name: Lưu video lên repo
+        run: |
+          git config user.name "nscgvn-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add videos reels/assets
+          git diff --cached --quiet || git commit -m "Render reels $(date +%F)"
+          git push
