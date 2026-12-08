@@ -62,4 +62,4 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add videos reels/assets
           git diff --cached --quiet || git commit -m "Render reels $(date +%F)"
-          git push
+          git pull --rebase -q origin master && git push
