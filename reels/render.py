@@ -163,7 +163,7 @@ def render(item, catalog, outdir, assets):
         tts(text, str(a))
         dur = duration(str(a)) + 0.35
         audio_files.append((a, dur))
-        bg = tmp / f"bg{i}.png"; bgs[i % len(bgs)].save(bg)
+        bg = tmp / f"bg{i}.png"; bgs[max(0, i - 1) % len(bgs)].save(bg)
         tx = tmp / f"tx{i}.png"; text_layer(text, kind, theme, slot, label).save(tx)
         frames = int(dur * FPS) + 1
         z = "min(zoom+0.0007,1.12)" if i % 2 == 0 else "if(eq(on,0),1.12,max(zoom-0.0007,1.0))"
