@@ -78,9 +78,9 @@ def photo_bg(path):
     src = Image.open(path).convert("RGB")
     fill = src.resize((W, H)).filter(ImageFilter.GaussianBlur(40))
     fill = Image.eval(fill, lambda v: int(v * 0.45))
-    s = min(W / src.width, (H * 0.62) / src.height)
+    s = min(W / src.width, (H * 0.55) / src.height)
     fg = src.resize((int(src.width * s), int(src.height * s)))
-    fill.paste(fg, ((W - fg.width) // 2, int(H * 0.12)))
+    fill.paste(fg, ((W - fg.width) // 2, int(H * 0.07)))
     return fill
 
 
