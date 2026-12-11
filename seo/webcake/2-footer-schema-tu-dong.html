@@ -1,0 +1,139 @@
+<!--
+  DÁN VÀO: Webcake > Cài đặt website > Mã tùy chỉnh > cuối <body> (footer, áp dụng toàn site)
+  Tự động sinh dữ liệu có cấu trúc (JSON-LD) từ dữ liệu Webcake đã có sẵn trên trang:
+    - Trang sản phẩm  (/products/...) : Product + Offer/AggregateOffer + BreadcrumbList
+    - Trang bài viết  (/blog/post/...): BlogPosting + BreadcrumbList
+    - Trang danh mục  (/categories/...): BreadcrumbList
+  Không cần sửa từng sản phẩm; sản phẩm mới cũng tự có schema.
+  Kiểm tra sau khi dán: https://search.google.com/test/rich-results
+-->
+<script>
+(function () {
+  try {
+    var SITE = 'https://www.nhasachcgvn.com';
+    var ORG = { '@id': SITE + '/#organization' };
+
+    // Đọc đối tượng JSON mà Webcake truyền vào dispatch('viewProduct' | 'viewPost', {...})
+    function readDispatch(action) {
+      var marker = "dispatch('" + action + "', ";
+      var scripts = document.getElementsByTagName('script');
+      for (var k = 0; k < scripts.length; k++) {
+        var t = scripts[k].text || '';
+        var i = t.indexOf(marker);
+        if (i < 0) continue;
+        i += marker.length;
+        var depth = 0, inStr = false, esc = false;
+        for (var j = i; j < t.length; j++) {
+          var c = t[j];
+          if (inStr) { if (esc) esc = false; else if (c === '\\') esc = true; else if (c === '"') inStr = false; continue; }
+          if (c === '"') inStr = true;
+          else if (c === '{') depth++;
+          else if (c === '}') { depth--; if (depth === 0) return JSON.parse(t.slice(i, j + 1)); }
+        }
+      }
+      return null;
+    }
+
+    function text(html, max) {
+      var d = document.createElement('div');
+      d.innerHTML = html || '';
+      var s = (d.textContent || '').replace(/\s+/g, ' ').trim();
+      return max && s.length > max ? s.slice(0, max - 1) + '…' : s;
+    }
+
+    function isoDate(v) {
+      if (!v) return undefined;
+      var m = /^(\d{1,2})-(\d{1,2})-(\d{4})$/.exec(v);           // "16-4-2025"
+      if (m) return m[3] + '-' + ('0' + m[2]).slice(-2) + '-' + ('0' + m[1]).slice(-2);
+      return /T\d\d:\d\d/.test(v) && !/(Z|[+-]\d\d:?\d\d)$/.test(v) ? v + 'Z' : v;
+    }
+
+    function breadcrumb() {
+      // Webcake có thể render 2 khối breadcrumb (mobile + desktop): chỉ lấy khối đầu tiên
+      var first = document.querySelector('.x-breadcrumb-item');
+      if (!first) return null;
+      var items = first.parentNode.querySelectorAll('.x-breadcrumb-item a');
+      var list = [];
+      for (var i = 0; i < items.length; i++) {
+        var a = items[i].cloneNode(true);
+        var icons = a.querySelectorAll('.x-icon');
+        for (var n = 0; n < icons.length; n++) icons[n].parentNode.removeChild(icons[n]);
+        var name = (a.textContent || '').replace(/\s*\/\s*$/, '').trim();
+        if (i === 0 && /^home$/i.test(name)) name = 'Trang chủ';
+        var href = items[i].getAttribute('href');
+        var url = href ? new URL(href, SITE).href : location.origin + location.pathname;
+        if (name) list.push({ '@type': 'ListItem', position: list.length + 1, name: name, item: url });
+      }
+      return list.length > 1 ? { '@type': 'BreadcrumbList', itemListElement: list } : null;
+    }
+
+    function inject(data) {
+      var s = document.createElement('script');
+      s.type = 'application/ld+json';
+      s.text = JSON.stringify(data);
+      document.head.appendChild(s);
+    }
+
+    var url = location.origin + location.pathname;
+    var graph = [];
+    var bc = breadcrumb();
+
+    if (/^\/products\//.test(location.pathname)) {
+      var p = readDispatch('viewProduct');
+      if (p && p.name) {
+        var vars = (p.variations || []).filter(function (v) { return !v.is_hidden && !v.is_removed; });
+        var images = [];
+        vars.forEach(function (v) { (v.images || []).forEach(function (im) { if (images.indexOf(im) < 0) images.push(im); }); });
+        if (p.image && images.indexOf(p.image) < 0) images.unshift(p.image);
+        var og = document.querySelector('meta[property="og:image"]');
+        if (!images.length && og) images.push(og.content);
+
+        var prices = vars.map(function (v) { return v.retail_price; }).filter(function (x) { return x > 0; });
+        var availability = p.is_runout ? 'https://schema.org/OutOfStock' : 'https://schema.org/InStock';
+        var product = {
+          '@type': 'Product',
+          '@id': url + '#product',
+          name: p.name,
+          url: url,
+          image: images.slice(0, 10),
+          description: text(p.description, 5000) || undefined,
+          sku: p.custom_id || (vars[0] && vars[0].custom_id) || undefined,
+          brand: p.brand && p.brand.name ? { '@type': 'Brand', name: p.brand.name } : undefined,
+          category: p.categories && p.categories[0] ? p.categories[0].name : undefined
+        };
+        if (!p.is_price_contact && prices.length) {
+          var low = Math.min.apply(null, prices), high = Math.max.apply(null, prices);
+          product.offers = prices.length === 1 || low === high
+            ? { '@type': 'Offer', url: url, priceCurrency: 'VND', price: low, availability: availability,
+                itemCondition: 'https://schema.org/NewCondition', seller: ORG }
+            : { '@type': 'AggregateOffer', url: url, priceCurrency: 'VND', lowPrice: low, highPrice: high,
+                offerCount: prices.length, availability: availability, seller: ORG };
+        }
+        if (p.rating_count > 0 && p.rating > 0) {
+          product.aggregateRating = { '@type': 'AggregateRating', ratingValue: p.rating, reviewCount: p.rating_count };
+        }
+        graph.push(product);
+      }
+    } else if (/^\/blog\/post\//.test(location.pathname)) {
+      var a = readDispatch('viewPost');
+      if (a && a.name) {
+        graph.push({
+          '@type': 'BlogPosting',
+          '@id': url + '#article',
+          headline: a.name.slice(0, 110),
+          description: text(a.summary, 300) || undefined,
+          image: a.images && a.images.length ? a.images : undefined,
+          datePublished: isoDate(a.inserted_at),
+          author: ORG,
+          publisher: ORG,
+          mainEntityOfPage: url,
+          inLanguage: document.documentElement.lang || 'vi-VN'
+        });
+      }
+    }
+
+    if (bc) graph.push(bc);
+    if (graph.length) inject({ '@context': 'https://schema.org', '@graph': graph });
+  } catch (e) { /* không làm hỏng trang nếu có lỗi */ }
+})();
+</script>

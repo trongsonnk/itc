@@ -1,0 +1,67 @@
+<!--
+  DÁN VÀO: Webcake > Cài đặt website > Mã tùy chỉnh > <head> (áp dụng toàn site)
+  Mục đích: khai báo doanh nghiệp (Organization + cửa hàng địa phương) cho Google,
+  hỗ trợ Knowledge Panel và SEO địa phương (Google Maps).
+  TRƯỚC KHI DÁN: kiểm tra lại giờ mở cửa, toạ độ và logo (các dòng có chú thích "KIỂM TRA").
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.nhasachcgvn.com/#organization",
+      "name": "Nhà Sách Công Giáo Việt Nam",
+      "alternateName": ["NSCGVN", "Catholic Shop Viet Nam"],
+      "url": "https://www.nhasachcgvn.com/",
+      "logo": "https://content.pancake.vn/1/s900x900/fwebp/e4/a7/aa/19/68dff43af718399026fffb22f91c53435830f63787a1ab2a09178417.png",
+      "telephone": "+84365234717",
+      "sameAs": [
+        "https://www.facebook.com/nscgvn",
+        "https://www.tiktok.com/@nscgvn",
+        "https://maps.app.goo.gl/aQD1jhQNeoXeyRk19"
+      ]
+    },
+    {
+      "@type": ["Store", "BookStore"],
+      "@id": "https://www.nhasachcgvn.com/#store",
+      "name": "Nhà Sách Công Giáo Việt Nam",
+      "url": "https://www.nhasachcgvn.com/",
+      "image": "https://content.pancake.vn/web-media-264/s1950x3380/fwebp/6d/27/7b/69/ce076dbb83e92ffc4383ecf367a016969adfd61f261b45746df62a7d-w:1200-h:630-l:197636-t:image/jpeg.jpeg",
+      "telephone": "+84365234717",
+      "priceRange": "₫₫",
+      "parentOrganization": { "@id": "https://www.nhasachcgvn.com/#organization" },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "183 Phùng Khoang",
+        "addressLocality": "Đại Mỗ",
+        "addressRegion": "Hà Nội",
+        "addressCountry": "VN"
+      },
+      "hasMap": "https://maps.app.goo.gl/aQD1jhQNeoXeyRk19",
+      "areaServed": "VN",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+          "opens": "08:00",
+          "closes": "21:00"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.nhasachcgvn.com/#website",
+      "url": "https://www.nhasachcgvn.com/",
+      "name": "Nhà Sách Công Giáo Việt Nam",
+      "inLanguage": "vi-VN",
+      "publisher": { "@id": "https://www.nhasachcgvn.com/#organization" }
+    }
+  ]
+}
+</script>
+<!--
+  KIỂM TRA: giờ mở cửa 08:00–21:00 hằng ngày chỉ là giá trị mẫu — sửa cho đúng giờ thật
+  (phải khớp với Google Business Profile). Nên thêm "geo": {"@type":"GeoCoordinates","latitude":..,"longitude":..}
+  lấy từ Google Maps của cửa hàng.
+-->
