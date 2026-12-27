@@ -110,5 +110,246 @@
  {"id":"2026-12-28-toi","date":"2026-12-28","slot":"toi","post_time":"20:00","theme":"christmas","sale":true,"products":["TH0816"],
   "hook":"Dạy con lần chuỗi: bắt đầu từ một chục kinh",
   "lines":["Đừng bắt con đọc cả chuỗi ngay. Bắt đầu với một chục kinh mỗi tối.","Cho con tự cầm một chuỗi tràng hạt riêng, con sẽ thấy đó là đồ quý của mình.","Mỗi hạt, con có thể nói một ý cầu nguyện: cho ông bà, cho bạn, cho người nghèo.","Chuỗi tràng hạt gỗ nhẹ, cầm vừa tay, rất hợp làm quà đầu năm cho các con.","Các mẫu trong video đều có tại Nhà Sách Công Giáo VN.","Nhắn tin cho page để được tư vấn chọn chuỗi cho bé."],
-  "caption":"Mẹo dạy con lần chuỗi Mân Côi từ một chục kinh mỗi tối 📿\nNhắn tin page để được tư vấn chọn chuỗi cho bé nhé!\n\n#TrangHat #ManCoi #GiaDinhCongGiao #NhaSachCongGiaoVN"}
+  "caption":"Mẹo dạy con lần chuỗi Mân Côi từ một chục kinh mỗi tối 📿\nNhắn tin page để được tư vấn chọn chuỗi cho bé nhé!\n\n#TrangHat #ManCoi #GiaDinhCongGiao #NhaSachCongGiaoVN"},
+{
+ "id": "2026-12-29-sang",
+ "date": "2026-12-29",
+ "slot": "sang",
+ "post_time": "06:30",
+ "theme": "christmas",
+ "sale": false,
+ "hook": "Cụ già Simêon đã đợi cả đời để được bế một Hài Nhi",
+ "lines": [
+  "Tin Mừng hôm nay kể: Đức Maria và Thánh Giuse đem Hài Nhi Giêsu lên đền thờ dâng cho Chúa.",
+  "Ở đó có ông Simêon, một người công chính, hằng mong đợi ơn cứu độ.",
+  "Ông bồng lấy Hài Nhi và cất lời chúc tụng: chính mắt ông đã được thấy ơn cứu độ.",
+  "Ông gọi Người là ánh sáng soi đường cho muôn dân.",
+  "Ông cũng báo trước: một lưỡi gươm sẽ đâm thâu tâm hồn Đức Mẹ.",
+  "Xin cho chúng con biết kiên nhẫn đợi chờ và nhận ra Chúa trong ngày sống hôm nay."
+ ],
+ "caption": "Lời Chúa 29/12 (Lc 2,22-35) – cụ già Simêon bồng Hài Nhi Giêsu ✨\n\n#LoiChua #BatNhatGiangSinh #CongGiao #NhaSachCongGiaoVN"
+},
+{
+ "id": "2026-12-29-toi",
+ "date": "2026-12-29",
+ "slot": "toi",
+ "post_time": "20:00",
+ "theme": "christmas",
+ "sale": false,
+ "products": [
+  "T0318",
+  "PV0311"
+ ],
+ "hook": "Giáng Sinh chưa hết đâu, đang là tuần Bát Nhật",
+ "lines": [
+  "Hội Thánh mừng lễ Giáng Sinh trọng thể suốt tám ngày, gọi là tuần Bát Nhật.",
+  "Vì thế, hang đá và đèn sao trong nhà vẫn còn nguyên ý nghĩa.",
+  "Mỗi tối, cả nhà hãy thắp nến bên hang đá và hát một bài thánh ca Giáng Sinh.",
+  "Mời một người trong nhà đọc đoạn Tin Mừng Chúa sinh ra, theo thánh Luca chương 2.",
+  "Rồi mỗi người dâng một lời nguyện ngắn cho gia đình và cho những ai đang cô đơn.",
+  "Chúc gia đình bạn một tuần Bát Nhật thật ấm áp và bình an."
+ ],
+ "caption": "Tuần Bát Nhật Giáng Sinh – giữ ngọn nến bên hang đá thêm ấm nhé 🕯\n\n#BatNhatGiangSinh #GiaDinhCongGiao #GiangSinh #NhaSachCongGiaoVN"
+},
+{
+ "id": "2026-12-30-sang",
+ "date": "2026-12-30",
+ "slot": "sang",
+ "post_time": "06:30",
+ "theme": "christmas",
+ "sale": false,
+ "hook": "Bà Anna: một đời cầu nguyện trong đền thờ",
+ "lines": [
+  "Tin Mừng hôm nay nhắc đến bà Anna, một nữ ngôn sứ đã cao tuổi.",
+  "Bà goá chồng từ sớm, không rời đền thờ, đêm ngày ăn chay cầu nguyện mà thờ phượng Chúa.",
+  "Gặp Hài Nhi, bà cảm tạ Thiên Chúa và nói về Người cho những ai đang mong ơn cứu chuộc.",
+  "Sau đó, Thánh Gia trở về Nadarét.",
+  "Ở đó, Hài Nhi ngày càng lớn lên, mạnh mẽ, đầy khôn ngoan và ân nghĩa của Thiên Chúa.",
+  "Xin Chúa chúc lành cho các bậc ông bà, những người âm thầm cầu nguyện cho con cháu."
+ ],
+ "caption": "Lời Chúa 30/12 (Lc 2,36-40) – bà Anna và lòng trung tín cầu nguyện 🙏\n\n#LoiChua #BaAnna #CongGiao #NhaSachCongGiaoVN"
+},
+{
+ "id": "2026-12-30-toi",
+ "date": "2026-12-30",
+ "slot": "toi",
+ "post_time": "20:00",
+ "theme": "christmas",
+ "sale": true,
+ "products": [
+  "TH0816",
+  "NS1360",
+  "TGS007"
+ ],
+ "hook": "Một món quà đầu năm mang theo lời cầu nguyện",
+ "lines": [
+  "Năm mới sắp đến, bạn muốn gửi điều gì cho người mình thương?",
+  "Một chuỗi tràng hạt gỗ, như lời nhắn: mình vẫn nhớ đến nhau trong kinh nguyện.",
+  "Một chiếc đèn lồng Giáng Sinh, đem chút ánh sáng ấm cho góc nhà.",
+  "Hay tượng Thánh Gia trên cuốn sách mở, xin cho gia đình luôn thuận hoà.",
+  "Các món quà trong video đều có tại Nhà Sách Công Giáo VN.",
+  "Mời bạn nhắn tin cho page để được tư vấn chọn quà phù hợp nhé."
+ ],
+ "caption": "Quà đầu năm ý nghĩa cho người thân 🎁\nNhắn tin page để được tư vấn nhé!\n\n#QuaTangCongGiao #NamMoi2027 #TrangHat #NhaSachCongGiaoVN"
+},
+{
+ "id": "2026-12-31-sang",
+ "date": "2026-12-31",
+ "slot": "sang",
+ "post_time": "06:30",
+ "theme": "christmas",
+ "sale": false,
+ "hook": "Ngày cuối năm, nghe lại: Ngôi Lời đã trở nên người phàm",
+ "lines": [
+  "Tin Mừng ngày 31/12 là lời tựa của thánh Gioan: Lúc khởi đầu đã có Ngôi Lời.",
+  "Ngôi Lời là ánh sáng chiếu soi trong bóng tối, và bóng tối đã không diệt được ánh sáng.",
+  "Ngôi Lời đã trở nên người phàm và cư ngụ giữa chúng ta.",
+  "Ai đón nhận Người thì được quyền trở nên con Thiên Chúa.",
+  "Một năm đã qua, có ngày vui, có ngày khó, nhưng Chúa vẫn ở cùng chúng ta.",
+  "Hôm nay, hãy dành ít phút tạ ơn Chúa vì từng ơn lành trong năm."
+ ],
+ "caption": "Lời Chúa 31/12 (Ga 1,1-18) – tạ ơn Chúa vì một năm đã qua ✨\n\n#LoiChua #TaOnCuoiNam #CongGiao #NhaSachCongGiaoVN"
+},
+{
+ "id": "2026-12-31-toi",
+ "date": "2026-12-31",
+ "slot": "toi",
+ "post_time": "20:00",
+ "theme": "newyear",
+ "sale": false,
+ "products": [
+  "PV0311",
+  "TH0816"
+ ],
+ "hook": "Đêm cuối năm: 3 lời nên nói trước mặt Chúa",
+ "lines": [
+  "Trước khi đón năm mới, mời cả nhà quây quần bên bàn thờ và thắp một ngọn nến.",
+  "Lời thứ nhất: tạ ơn, vì sức khoẻ, cơm ăn, công việc và những người bên cạnh.",
+  "Lời thứ hai: xin lỗi Chúa, và xin lỗi nhau những điều đã làm người kia buồn.",
+  "Lời thứ ba: phó thác năm mới, với mọi dự định, trong tay Chúa quan phòng.",
+  "Kết thúc bằng một chục kinh Mân Côi cầu cho gia đình được bình an.",
+  "Kính chúc bạn và gia đình bước sang năm mới tràn đầy ơn Chúa."
+ ],
+ "caption": "Đêm cuối năm: Tạ ơn – Xin lỗi – Phó thác 🙏\n\n#TaOnCuoiNam #NamMoi2027 #GiaDinhCongGiao #NhaSachCongGiaoVN"
+},
+{
+ "id": "2027-01-01-sang",
+ "date": "2027-01-01",
+ "slot": "sang",
+ "post_time": "06:30",
+ "theme": "newyear",
+ "sale": false,
+ "hook": "Ngày đầu năm, Hội Thánh mừng Đức Maria, Mẹ Thiên Chúa",
+ "lines": [
+  "Mừng năm mới! Hôm nay là lễ trọng Đức Maria, Mẹ Thiên Chúa.",
+  "Công đồng Êphêsô năm 431 đã tuyên xưng Đức Maria là Mẹ Thiên Chúa.",
+  "Tin Mừng kể: các mục đồng vội vã đến Bêlem và gặp Đức Maria, Thánh Giuse cùng Hài Nhi.",
+  "Còn Đức Maria thì ghi nhớ mọi kỷ niệm ấy và suy đi nghĩ lại trong lòng.",
+  "Hôm nay cũng là Ngày Thế giới Hoà bình, xin cầu cho mọi dân tộc được bình an.",
+  "Lạy Mẹ Maria, xin chuyển cầu cho chúng con suốt năm mới này."
+ ],
+ "caption": "Chúc mừng năm mới 2027! Lễ Đức Maria, Mẹ Thiên Chúa 💙\n\n#MeThienChua #NamMoi2027 #NgayHoaBinh #NhaSachCongGiaoVN"
+},
+{
+ "id": "2027-01-01-toi",
+ "date": "2027-01-01",
+ "slot": "toi",
+ "post_time": "20:00",
+ "theme": "newyear",
+ "sale": true,
+ "products": [
+  "TH0816",
+  "T0318"
+ ],
+ "hook": "Đầu năm, dâng gia đình cho Mẹ Maria",
+ "lines": [
+  "Khởi đầu năm mới, nhiều gia đình có thói quen cùng nhau đọc kinh dâng mình cho Đức Mẹ.",
+  "Bạn chỉ cần một góc nhỏ sạch sẽ, một ngọn nến và vài phút bên nhau.",
+  "Một chuỗi tràng hạt gỗ cầm vừa tay, để mỗi ngày trong năm đều có giờ cầu nguyện.",
+  "Một hang đá mini Thánh Gia, gọn gàng đặt trên bàn làm việc hay kệ sách.",
+  "Các mẫu trong video đều có tại Nhà Sách Công Giáo VN.",
+  "Nhắn tin cho page để được tư vấn thêm nhé. Chúc bạn năm mới bình an!"
+ ],
+ "caption": "Đầu năm cùng nhau lần chuỗi, dâng gia đình cho Mẹ 📿\nNhắn tin page để được tư vấn nhé!\n\n#ManCoi #NamMoi2027 #MeMaria #NhaSachCongGiaoVN"
+},
+{
+ "id": "2027-01-02-sang",
+ "date": "2027-01-02",
+ "slot": "sang",
+ "post_time": "06:30",
+ "theme": "christmas",
+ "sale": false,
+ "hook": "Hai người bạn thân cùng nên thánh",
+ "lines": [
+  "Hôm nay Hội Thánh nhớ thánh Basiliô Cả và thánh Grêgôriô thành Nadien.",
+  "Hai ngài quen nhau khi đi học ở Athêna và trở thành đôi bạn thân thiết.",
+  "Cả hai về sau làm giám mục, được tôn kính là Tiến sĩ Hội Thánh.",
+  "Tình bạn của các ngài giúp nhau sống đức tin và hướng lòng về Chúa.",
+  "Tin Mừng hôm nay, ông Gioan Tẩy Giả khiêm tốn nhận mình chỉ là tiếng hô dọn đường cho Chúa.",
+  "Xin cho chúng con có những người bạn tốt, và biết là bạn tốt của người khác."
+ ],
+ "caption": "2/1 – Thánh Basiliô và Thánh Grêgôriô: tình bạn đưa nhau đến gần Chúa 🤝\n\n#ThanhBasilio #ThanhGregorio #CongGiao #NhaSachCongGiaoVN"
+},
+{
+ "id": "2027-01-02-toi",
+ "date": "2027-01-02",
+ "slot": "toi",
+ "post_time": "20:00",
+ "theme": "christmas",
+ "sale": false,
+ "products": [
+  "TGS002",
+  "T0532"
+ ],
+ "hook": "Mai lễ Hiển Linh, đã đến lúc Ba Vua vào hang đá",
+ "lines": [
+  "Nhiều gia đình đặt tượng Ba Vua ở xa hang đá, rồi mỗi ngày nhích lại gần hơn.",
+  "Đến lễ Hiển Linh thì đặt các ngài trước Chúa Hài Đồng.",
+  "Ba nhà chiêm tinh đã đi theo ánh sao, hỏi đường và không bỏ cuộc.",
+  "Gặp được Hài Nhi, các ông sấp mình thờ lạy rồi dâng lễ vật.",
+  "Tối nay, bạn hãy cho các con tự tay đặt Ba Vua vào hang đá.",
+  "Và hỏi con: con muốn dâng Chúa điều gì trong năm mới?"
+ ],
+ "caption": "Mai lễ Hiển Linh – cùng con đặt Ba Vua vào hang đá ⭐\n\n#LeHienLinh #BaVua #HangDa #NhaSachCongGiaoVN"
+},
+{
+ "id": "2027-01-03-sang",
+ "date": "2027-01-03",
+ "slot": "sang",
+ "post_time": "06:30",
+ "theme": "christmas",
+ "sale": false,
+ "hook": "Lễ Chúa Hiển Linh: ba lễ vật nói điều gì?",
+ "lines": [
+  "Hôm nay Hội Thánh Việt Nam mừng lễ Chúa Hiển Linh: Chúa tỏ mình cho muôn dân.",
+  "Tin Mừng kể các nhà chiêm tinh từ phương Đông theo ánh sao đến thờ lạy Hài Nhi.",
+  "Họ dâng vàng, được hiểu là lễ vật kính Người là Vua.",
+  "Nhũ hương, để tôn thờ Người là Thiên Chúa.",
+  "Mộc dược, loại hương liệu dùng khi mai táng, báo trước cuộc khổ nạn của Người.",
+  "Còn chúng ta, hãy dâng Chúa lòng tin, lời cầu nguyện và một việc bác ái."
+ ],
+ "caption": "Lễ Chúa Hiển Linh (Mt 2,1-12) – vàng, nhũ hương, mộc dược ⭐\n\n#LeHienLinh #LoiChua #CongGiao #NhaSachCongGiaoVN"
+},
+{
+ "id": "2027-01-03-toi",
+ "date": "2027-01-03",
+ "slot": "toi",
+ "post_time": "20:00",
+ "theme": "christmas",
+ "sale": true,
+ "products": [
+  "TGS003",
+  "TGS026"
+ ],
+ "hook": "Hang đá có Ba Vua: trọn câu chuyện Bêlem",
+ "lines": [
+  "Lễ Hiển Linh là dịp nhiều gia đình ngắm lại hang đá với đầy đủ Ba Vua.",
+  "Ở giữa là Chúa Hài Đồng, bên cạnh có Đức Mẹ và Thánh Giuse.",
+  "Ba Vua cầm lễ vật, người đứng, người quỳ, cùng hướng về Hài Nhi.",
+  "Bạn muốn sắm thêm cho mùa Giáng Sinh sau? Chọn sớm sẽ thong thả hơn.",
+  "Các bộ tượng trong video đều có tại Nhà Sách Công Giáo VN.",
+  "Nhắn tin cho page để được tư vấn kích thước phù hợp với góc nhà bạn."
+ ],
+ "caption": "Bộ hang đá có Ba Vua cho gia đình và giáo xứ ⭐\nNhắn tin page để được tư vấn nhé!\n\n#HangDa #BaVua #LeHienLinh #NhaSachCongGiaoVN"
+}
 ]
